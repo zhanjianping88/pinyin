@@ -1,0 +1,7 @@
+{
+  "name": "Pinyin Master - Mobile",
+  "description": "A mobile-optimized Chinese character to Pinyin converter with voice input and text-to-speech support, perfect for WeChat.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
